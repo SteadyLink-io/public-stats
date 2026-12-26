@@ -1,0 +1,25 @@
+name: Save yesterday's numbers
+
+on:
+  schedule:
+    - cron: "17 11 * * *" # 6:17 AM EST, 7:17 AM EDT, after the day is sealed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: daily
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node verify.mjs --update
+      - run: |
+          git diff --quiet days.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Numbers through $(node -p 'require("./days.json").at(-1).day')" days.json
+          git push
