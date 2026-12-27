@@ -115,5 +115,6 @@
   {"day":"2026-12-22","downloads":4069,"bytes":39028082216,"updates":11,"seal":"e8e0ccb3dfd9bd6ac91971474bdfad10951e0670d074401a80dbfdaa18e628b6"},
   {"day":"2026-12-23","downloads":6815,"bytes":35717999348,"updates":11,"seal":"1778b0c69ded44d268b7eba94706b57a779e25443d1908b20ee1b90bfe88fcbe"},
   {"day":"2026-12-24","downloads":6962,"bytes":79759766156,"updates":13,"seal":"71936e2ed6da43ef0da565b677834e797f29e78922d1a7e42a7978998291f5f8"},
-  {"day":"2026-12-25","downloads":10414,"bytes":103381653195,"updates":8,"seal":"301c85e0382adb4e4f696d5976c9d9f1cb5dd888b840a3d923bb04a752c8555c"}
+  {"day":"2026-12-25","downloads":10414,"bytes":103381653195,"updates":8,"seal":"301c85e0382adb4e4f696d5976c9d9f1cb5dd888b840a3d923bb04a752c8555c"},
+  {"day":"2026-12-26","downloads":14795,"bytes":83617213533,"updates":5,"seal":"2dba2ce1b5044b432e6f26fe7998c9798db5a4e71b334819087b04dd495806db"}
 ]
